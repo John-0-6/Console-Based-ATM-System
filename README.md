@@ -35,4 +35,4 @@ A simple console-based ATM system built in Java. This project allows users to in
 
 1. **Clone the repository:**
    ```bash
-   git clone https://github.com/John-0-6/Console-Based-ATM-System.git
+   git clone https://github.com/John-0-6/ATM-System-Console-Based.git
