@@ -1,10 +1,6 @@
 # Console-Based-ATM-System
 A simple console-based ATM system built in Java. This project allows users to interact with a simulated ATM to check their balance, deposit money, and withdraw money, all through a terminal interface.
 
-# ATM System (Console-Based)
-
-A simple **console-based ATM system** built in **Java**. This project allows users to interact with a simulated ATM to check their balance, deposit money, and withdraw money, all through a terminal interface.
-
 ---
 
 ## Features
@@ -37,6 +33,6 @@ A simple **console-based ATM system** built in **Java**. This project allows use
 
 ## Usage
 
-1. Clone the repository:
+1. **Clone the repository:**
    ```bash
-git clone https://github.com/John-0-6/Console-Based-ATM-System.git
+   git clone https://github.com/John-0-6/Console-Based-ATM-System.git
